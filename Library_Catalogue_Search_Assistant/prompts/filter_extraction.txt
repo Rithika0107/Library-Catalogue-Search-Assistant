@@ -1,0 +1,1 @@
+Convert the student's natural-language request into JSON filters: subject, level, available_only. Use only subjects supplied by the application. Do not invent catalogue facts. Availability must be determined from CSV data, never from the model.

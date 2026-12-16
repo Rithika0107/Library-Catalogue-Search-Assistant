@@ -1,0 +1,1 @@
+For each supplied catalogue record, write one short reason it may fit the request. Use only supplied facts. Do not claim availability. Return JSON keyed by book_id.

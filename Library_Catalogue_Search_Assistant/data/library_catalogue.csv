@@ -1,0 +1,151 @@
+book_id,title,author,subject,level,copies_available,shelf
+LIB0001,Database System Concepts,A. Silberschatz,DBMS,Beginner,0,A-10
+LIB0002,Python Crash Course,R. Elmasri,Python,Beginner,1,B-11
+LIB0003,Data Structures Using C,Eric Matthes,Data Structures,Beginner,2,C-12
+LIB0004,Hands-On Machine Learning,Al Sweigart,Machine Learning,Intermediate,3,D-13
+LIB0005,Computer Networking: A Top-Down Approach,Mark Lutz,Networking,Intermediate,4,E-14
+LIB0006,Operating System Concepts,Thomas H. Cormen,Operating Systems,Intermediate,5,F-15
+LIB0007,Artificial Intelligence: A Modern Approach,Aurélien Géron,Artificial Intelligence,Advanced,0,G-16
+LIB0008,HTML and CSS,Andrew S. Tanenbaum,Web Development,Advanced,1,H-17
+LIB0009,Computer Security,James Kurose,Cybersecurity,Advanced,2,A-18
+LIB0010,Cloud Computing: Concepts,Stuart Russell,Cloud Computing,Beginner,3,B-19
+LIB0011,Fundamentals of Database Systems,A. Silberschatz,DBMS,Beginner,4,C-20
+LIB0012,Automate the Boring Stuff with Python,R. Elmasri,Python,Beginner,5,D-21
+LIB0013,Data Structures and Algorithms in Python,Eric Matthes,Data Structures,Intermediate,0,E-22
+LIB0014,Pattern Recognition and Machine Learning,Al Sweigart,Machine Learning,Intermediate,1,F-23
+LIB0015,Data Communications and Networking,Mark Lutz,Networking,Intermediate,2,G-24
+LIB0016,Modern Operating Systems,Thomas H. Cormen,Operating Systems,Advanced,3,H-25
+LIB0017,Deep Learning,Aurélien Géron,Artificial Intelligence,Advanced,4,A-26
+LIB0018,JavaScript: The Good Parts,Andrew S. Tanenbaum,Web Development,Advanced,5,B-27
+LIB0019,The Web Application Hacker's Handbook,James Kurose,Cybersecurity,Beginner,0,C-28
+LIB0020,Architecting the Cloud,Stuart Russell,Cloud Computing,Beginner,1,D-29
+LIB0021,Database Management Systems,A. Silberschatz,DBMS,Beginner,2,E-10
+LIB0022,Learning Python,R. Elmasri,Python,Intermediate,3,F-11
+LIB0023,Introduction to Algorithms,Eric Matthes,Data Structures,Intermediate,4,G-12
+LIB0024,Machine Learning for Beginners,Al Sweigart,Machine Learning,Intermediate,5,H-13
+LIB0025,Computer Networks,Mark Lutz,Networking,Advanced,0,A-14
+LIB0026,Operating Systems: Three Easy Pieces,Thomas H. Cormen,Operating Systems,Advanced,1,B-15
+LIB0027,AI: Foundations of Computational Agents,Aurélien Géron,Artificial Intelligence,Advanced,2,C-16
+LIB0028,Learning React,Andrew S. Tanenbaum,Web Development,Beginner,3,D-17
+LIB0029,Cybersecurity Essentials,James Kurose,Cybersecurity,Beginner,4,E-18
+LIB0030,Cloud Native Patterns,Stuart Russell,Cloud Computing,Beginner,5,F-19
+LIB0031,SQL in 10 Minutes,A. Silberschatz,DBMS,Intermediate,0,G-20
+LIB0032,Fluent Python,R. Elmasri,Python,Intermediate,1,H-21
+LIB0033,Data Structures Using C (Volume 4),Eric Matthes,Data Structures,Intermediate,2,A-22
+LIB0034,Hands-On Machine Learning (Volume 4),Al Sweigart,Machine Learning,Advanced,3,B-23
+LIB0035,Computer Networking: A Top-Down Approach (Volume 4),Mark Lutz,Networking,Advanced,4,C-24
+LIB0036,Operating System Concepts (Volume 4),Thomas H. Cormen,Operating Systems,Advanced,5,D-25
+LIB0037,Artificial Intelligence: A Modern Approach (Volume 4),Aurélien Géron,Artificial Intelligence,Beginner,0,E-26
+LIB0038,Eloquent JavaScript,Andrew S. Tanenbaum,Web Development,Beginner,1,F-27
+LIB0039,Computer Security (Volume 4),James Kurose,Cybersecurity,Beginner,2,G-28
+LIB0040,Cloud Computing: Concepts (Volume 4),Stuart Russell,Cloud Computing,Intermediate,3,H-29
+LIB0041,Database System Concepts (Volume 5),A. Silberschatz,DBMS,Intermediate,4,A-10
+LIB0042,Python Crash Course (Volume 5),R. Elmasri,Python,Intermediate,5,B-11
+LIB0043,Data Structures and Algorithms in Python (Volume 5),Eric Matthes,Data Structures,Advanced,0,C-12
+LIB0044,Pattern Recognition and Machine Learning (Volume 5),Al Sweigart,Machine Learning,Advanced,1,D-13
+LIB0045,Data Communications and Networking (Volume 5),Mark Lutz,Networking,Advanced,2,E-14
+LIB0046,Modern Operating Systems (Volume 5),Thomas H. Cormen,Operating Systems,Beginner,3,F-15
+LIB0047,Deep Learning (Volume 5),Aurélien Géron,Artificial Intelligence,Beginner,4,G-16
+LIB0048,HTML and CSS (Volume 5),Andrew S. Tanenbaum,Web Development,Beginner,5,H-17
+LIB0049,The Web Application Hacker's Handbook (Volume 5),James Kurose,Cybersecurity,Intermediate,0,A-18
+LIB0050,Architecting the Cloud (Volume 5),Stuart Russell,Cloud Computing,Intermediate,1,B-19
+LIB0051,Fundamentals of Database Systems (Volume 6),A. Silberschatz,DBMS,Intermediate,2,C-20
+LIB0052,Automate the Boring Stuff with Python (Volume 6),R. Elmasri,Python,Advanced,3,D-21
+LIB0053,Introduction to Algorithms (Volume 6),Eric Matthes,Data Structures,Advanced,4,E-22
+LIB0054,Machine Learning for Beginners (Volume 6),Al Sweigart,Machine Learning,Advanced,5,F-23
+LIB0055,Computer Networks (Volume 6),Mark Lutz,Networking,Beginner,0,G-24
+LIB0056,Operating Systems: Three Easy Pieces (Volume 6),Thomas H. Cormen,Operating Systems,Beginner,1,H-25
+LIB0057,AI: Foundations of Computational Agents (Volume 6),Aurélien Géron,Artificial Intelligence,Beginner,2,A-26
+LIB0058,JavaScript: The Good Parts (Volume 6),Andrew S. Tanenbaum,Web Development,Intermediate,3,B-27
+LIB0059,Cybersecurity Essentials (Volume 6),James Kurose,Cybersecurity,Intermediate,4,C-28
+LIB0060,Cloud Native Patterns (Volume 6),Stuart Russell,Cloud Computing,Intermediate,5,D-29
+LIB0061,Database Management Systems (Volume 7),A. Silberschatz,DBMS,Advanced,0,E-10
+LIB0062,Learning Python (Volume 7),R. Elmasri,Python,Advanced,1,F-11
+LIB0063,Data Structures Using C (Volume 7),Eric Matthes,Data Structures,Advanced,2,G-12
+LIB0064,Hands-On Machine Learning (Volume 7),Al Sweigart,Machine Learning,Beginner,3,H-13
+LIB0065,Computer Networking: A Top-Down Approach (Volume 7),Mark Lutz,Networking,Beginner,4,A-14
+LIB0066,Operating System Concepts (Volume 7),Thomas H. Cormen,Operating Systems,Beginner,5,B-15
+LIB0067,Artificial Intelligence: A Modern Approach (Volume 7),Aurélien Géron,Artificial Intelligence,Intermediate,0,C-16
+LIB0068,Learning React (Volume 7),Andrew S. Tanenbaum,Web Development,Intermediate,1,D-17
+LIB0069,Computer Security (Volume 7),James Kurose,Cybersecurity,Intermediate,2,E-18
+LIB0070,Cloud Computing: Concepts (Volume 7),Stuart Russell,Cloud Computing,Advanced,3,F-19
+LIB0071,SQL in 10 Minutes (Volume 8),A. Silberschatz,DBMS,Advanced,4,G-20
+LIB0072,Fluent Python (Volume 8),R. Elmasri,Python,Advanced,5,H-21
+LIB0073,Data Structures and Algorithms in Python (Volume 8),Eric Matthes,Data Structures,Beginner,0,A-22
+LIB0074,Pattern Recognition and Machine Learning (Volume 8),Al Sweigart,Machine Learning,Beginner,1,B-23
+LIB0075,Data Communications and Networking (Volume 8),Mark Lutz,Networking,Beginner,2,C-24
+LIB0076,Modern Operating Systems (Volume 8),Thomas H. Cormen,Operating Systems,Intermediate,3,D-25
+LIB0077,Deep Learning (Volume 8),Aurélien Géron,Artificial Intelligence,Intermediate,4,E-26
+LIB0078,Eloquent JavaScript (Volume 8),Andrew S. Tanenbaum,Web Development,Intermediate,5,F-27
+LIB0079,The Web Application Hacker's Handbook (Volume 8),James Kurose,Cybersecurity,Advanced,0,G-28
+LIB0080,Architecting the Cloud (Volume 8),Stuart Russell,Cloud Computing,Advanced,1,H-29
+LIB0081,Database System Concepts (Volume 9),A. Silberschatz,DBMS,Advanced,2,A-10
+LIB0082,Python Crash Course (Volume 9),R. Elmasri,Python,Beginner,3,B-11
+LIB0083,Introduction to Algorithms (Volume 9),Eric Matthes,Data Structures,Beginner,4,C-12
+LIB0084,Machine Learning for Beginners (Volume 9),Al Sweigart,Machine Learning,Beginner,5,D-13
+LIB0085,Computer Networks (Volume 9),Mark Lutz,Networking,Intermediate,0,E-14
+LIB0086,Operating Systems: Three Easy Pieces (Volume 9),Thomas H. Cormen,Operating Systems,Intermediate,1,F-15
+LIB0087,AI: Foundations of Computational Agents (Volume 9),Aurélien Géron,Artificial Intelligence,Intermediate,2,G-16
+LIB0088,HTML and CSS (Volume 9),Andrew S. Tanenbaum,Web Development,Advanced,3,H-17
+LIB0089,Cybersecurity Essentials (Volume 9),James Kurose,Cybersecurity,Advanced,4,A-18
+LIB0090,Cloud Native Patterns (Volume 9),Stuart Russell,Cloud Computing,Advanced,5,B-19
+LIB0091,Fundamentals of Database Systems (Volume 10),A. Silberschatz,DBMS,Beginner,0,C-20
+LIB0092,Automate the Boring Stuff with Python (Volume 10),R. Elmasri,Python,Beginner,1,D-21
+LIB0093,Data Structures Using C (Volume 10),Eric Matthes,Data Structures,Beginner,2,E-22
+LIB0094,Hands-On Machine Learning (Volume 10),Al Sweigart,Machine Learning,Intermediate,3,F-23
+LIB0095,Computer Networking: A Top-Down Approach (Volume 10),Mark Lutz,Networking,Intermediate,4,G-24
+LIB0096,Operating System Concepts (Volume 10),Thomas H. Cormen,Operating Systems,Intermediate,5,H-25
+LIB0097,Artificial Intelligence: A Modern Approach (Volume 10),Aurélien Géron,Artificial Intelligence,Advanced,0,A-26
+LIB0098,JavaScript: The Good Parts (Volume 10),Andrew S. Tanenbaum,Web Development,Advanced,1,B-27
+LIB0099,Computer Security (Volume 10),James Kurose,Cybersecurity,Advanced,2,C-28
+LIB0100,Cloud Computing: Concepts (Volume 10),Stuart Russell,Cloud Computing,Beginner,3,D-29
+LIB0101,Database Management Systems (Volume 11),A. Silberschatz,DBMS,Beginner,4,E-10
+LIB0102,Learning Python (Volume 11),R. Elmasri,Python,Beginner,5,F-11
+LIB0103,Data Structures and Algorithms in Python (Volume 11),Eric Matthes,Data Structures,Intermediate,0,G-12
+LIB0104,Pattern Recognition and Machine Learning (Volume 11),Al Sweigart,Machine Learning,Intermediate,1,H-13
+LIB0105,Data Communications and Networking (Volume 11),Mark Lutz,Networking,Intermediate,2,A-14
+LIB0106,Modern Operating Systems (Volume 11),Thomas H. Cormen,Operating Systems,Advanced,3,B-15
+LIB0107,Deep Learning (Volume 11),Aurélien Géron,Artificial Intelligence,Advanced,4,C-16
+LIB0108,Learning React (Volume 11),Andrew S. Tanenbaum,Web Development,Advanced,5,D-17
+LIB0109,The Web Application Hacker's Handbook (Volume 11),James Kurose,Cybersecurity,Beginner,0,E-18
+LIB0110,Architecting the Cloud (Volume 11),Stuart Russell,Cloud Computing,Beginner,1,F-19
+LIB0111,SQL in 10 Minutes (Volume 12),A. Silberschatz,DBMS,Beginner,2,G-20
+LIB0112,Fluent Python (Volume 12),R. Elmasri,Python,Intermediate,3,H-21
+LIB0113,Introduction to Algorithms (Volume 12),Eric Matthes,Data Structures,Intermediate,4,A-22
+LIB0114,Machine Learning for Beginners (Volume 12),Al Sweigart,Machine Learning,Intermediate,5,B-23
+LIB0115,Computer Networks (Volume 12),Mark Lutz,Networking,Advanced,0,C-24
+LIB0116,Operating Systems: Three Easy Pieces (Volume 12),Thomas H. Cormen,Operating Systems,Advanced,1,D-25
+LIB0117,AI: Foundations of Computational Agents (Volume 12),Aurélien Géron,Artificial Intelligence,Advanced,2,E-26
+LIB0118,Eloquent JavaScript (Volume 12),Andrew S. Tanenbaum,Web Development,Beginner,3,F-27
+LIB0119,Cybersecurity Essentials (Volume 12),James Kurose,Cybersecurity,Beginner,4,G-28
+LIB0120,Cloud Native Patterns (Volume 12),Stuart Russell,Cloud Computing,Beginner,5,H-29
+LIB0121,Database System Concepts (Volume 13),A. Silberschatz,DBMS,Intermediate,0,A-10
+LIB0122,Python Crash Course (Volume 13),R. Elmasri,Python,Intermediate,1,B-11
+LIB0123,Data Structures Using C (Volume 13),Eric Matthes,Data Structures,Intermediate,2,C-12
+LIB0124,Hands-On Machine Learning (Volume 13),Al Sweigart,Machine Learning,Advanced,3,D-13
+LIB0125,Computer Networking: A Top-Down Approach (Volume 13),Mark Lutz,Networking,Advanced,4,E-14
+LIB0126,Operating System Concepts (Volume 13),Thomas H. Cormen,Operating Systems,Advanced,5,F-15
+LIB0127,Artificial Intelligence: A Modern Approach (Volume 13),Aurélien Géron,Artificial Intelligence,Beginner,0,G-16
+LIB0128,HTML and CSS (Volume 13),Andrew S. Tanenbaum,Web Development,Beginner,1,H-17
+LIB0129,Computer Security (Volume 13),James Kurose,Cybersecurity,Beginner,2,A-18
+LIB0130,Cloud Computing: Concepts (Volume 13),Stuart Russell,Cloud Computing,Intermediate,3,B-19
+LIB0131,Fundamentals of Database Systems (Volume 14),A. Silberschatz,DBMS,Intermediate,4,C-20
+LIB0132,Automate the Boring Stuff with Python (Volume 14),R. Elmasri,Python,Intermediate,5,D-21
+LIB0133,Data Structures and Algorithms in Python (Volume 14),Eric Matthes,Data Structures,Advanced,0,E-22
+LIB0134,Pattern Recognition and Machine Learning (Volume 14),Al Sweigart,Machine Learning,Advanced,1,F-23
+LIB0135,Data Communications and Networking (Volume 14),Mark Lutz,Networking,Advanced,2,G-24
+LIB0136,Modern Operating Systems (Volume 14),Thomas H. Cormen,Operating Systems,Beginner,3,H-25
+LIB0137,Deep Learning (Volume 14),Aurélien Géron,Artificial Intelligence,Beginner,4,A-26
+LIB0138,JavaScript: The Good Parts (Volume 14),Andrew S. Tanenbaum,Web Development,Beginner,5,B-27
+LIB0139,The Web Application Hacker's Handbook (Volume 14),James Kurose,Cybersecurity,Intermediate,0,C-28
+LIB0140,Architecting the Cloud (Volume 14),Stuart Russell,Cloud Computing,Intermediate,1,D-29
+LIB0141,Database Management Systems (Volume 15),A. Silberschatz,DBMS,Intermediate,2,E-10
+LIB0142,Learning Python (Volume 15),R. Elmasri,Python,Advanced,3,F-11
+LIB0143,Introduction to Algorithms (Volume 15),Eric Matthes,Data Structures,Advanced,4,G-12
+LIB0144,Machine Learning for Beginners (Volume 15),Al Sweigart,Machine Learning,Advanced,5,H-13
+LIB0145,Computer Networks (Volume 15),Mark Lutz,Networking,Beginner,0,A-14
+LIB0146,Operating Systems: Three Easy Pieces (Volume 15),Thomas H. Cormen,Operating Systems,Beginner,1,B-15
+LIB0147,AI: Foundations of Computational Agents (Volume 15),Aurélien Géron,Artificial Intelligence,Beginner,2,C-16
+LIB0148,Learning React (Volume 15),Andrew S. Tanenbaum,Web Development,Intermediate,3,D-17
+LIB0149,Cybersecurity Essentials (Volume 15),James Kurose,Cybersecurity,Intermediate,4,E-18
+LIB0150,Cloud Native Patterns (Volume 15),Stuart Russell,Cloud Computing,Intermediate,5,F-19
