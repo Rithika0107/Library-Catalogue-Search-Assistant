@@ -270,7 +270,7 @@ if request:
                     reasons = {}
             display = results.copy()
             display["availability"] = display["copies_available"].apply(
-                lambda n: "Available" if n > 0 else "Reserve only"
+                lambda n: f"Available – {n} copies currently available." if n > 0 else "Currently unavailable – 0 copies available. Reservation required."
             )
             display["Why it fits"] = [reasons.get(i, "Matches the selected catalogue filters.") for i in display.index]
             st.subheader(f"Found {len(display)} matching title(s)")
